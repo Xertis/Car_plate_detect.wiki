@@ -1,9 +1,9 @@
 ### CarPlate Class
 
 #### Initialization
-- modelpath (str): Path to the YOLO model.
-- **tesseractpath (str): Path to Tesseract executable.
-- tesseractwhitelist (str): Whitelist for Tesseract OCR characters.
+- model_path (str): Path to the YOLO model.
+- **tesseract_path (str): Path to Tesseract executable.
+- tesseract_white_list (str): Whitelist for Tesseract OCR characters.
 ```python
 cp = CarPlate(r"D:\Neuro.pt", r"C:\tesseract.exe", r"ABCDEFG")
 ```
