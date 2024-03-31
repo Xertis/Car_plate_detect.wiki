@@ -13,8 +13,11 @@
      - image (Union[str, Image.Image]): Input image file path or Pillow image object.
    - **Returns**:
      - recognizedtext (str): Extracted text from the image.
+```python
+image = cp.CarPlate_detect(r"D:\example.jpg") -> Pillow.Image
+```
 
-2. CarPlatedetect(path: str) -> Image.Image
+2. CarPlatedetect(path: str) -> Pillow.Image
    - This method detects and extracts a car plate from an image using YOLO model.
    - **Parameters**:
      - path (str): Path to the input image.
