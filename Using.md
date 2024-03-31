@@ -4,7 +4,9 @@
 - modelpath (str): Path to the YOLO model.
 - **tesseractpath (str): Path to Tesseract executable.
 - tesseractwhitelist (str): Whitelist for Tesseract OCR characters.
-
+```python
+cp = CarPlate(r"D:\Neuro.pt", r"C:\tesseract.exe", r"ABCDEFG")
+```
 #### Methods
 
 1. readtext(image: Union[str, Image.Image]) -> str
@@ -14,7 +16,7 @@
    - **Returns**:
      - recognizedtext (str): Extracted text from the image.
 ```python
-cp.read_text(image) -> str
+text = cp.read_text(image) -> str
 ```
 
 2. CarPlatedetect(path: str) -> Pillow.Image
