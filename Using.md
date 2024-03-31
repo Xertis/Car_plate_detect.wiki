@@ -14,7 +14,7 @@
    - **Returns**:
      - recognizedtext (str): Extracted text from the image.
 ```python
-image = cp.CarPlate_detect(r"D:\example.jpg") -> Pillow.Image
+cp.read_text(image) -> str
 ```
 
 2. CarPlatedetect(path: str) -> Pillow.Image
@@ -24,3 +24,6 @@ image = cp.CarPlate_detect(r"D:\example.jpg") -> Pillow.Image
    - **Returns**:
      - croppedimage (Image.Image): Cropped image of the detected car plate.
      - False: If no car plate is detected in the image.
+```python
+image = cp.CarPlate_detect(r"D:\example.jpg") -> Pillow.Image
+```
