@@ -14,7 +14,7 @@ cp = CarPlate(r"D:\Neuro.pt", r"C:\tesseract.exe", r"ABCDEFG")
    - **Parameters**:
      - image = str or Pillow.Image: Input image file path or Pillow image object.
    - **Returns**:
-     - recognizedtext (str): Extracted text from the image.
+     - recognized_text (str): Extracted text from the image.
 ```python
 text = cp.read_text(image) -> str
 ```
