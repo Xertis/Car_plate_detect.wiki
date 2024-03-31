@@ -12,7 +12,7 @@ cp = CarPlate(r"D:\Neuro.pt", r"C:\tesseract.exe", r"ABCDEFG")
 1. readtext(image: Union[str, Image.Image]) -> str
    - This method reads text from an image using Tesseract OCR.
    - **Parameters**:
-     - image (Union[str, Image.Image]): Input image file path or Pillow image object.
+     - image = str or Pillow.Image: Input image file path or Pillow image object.
    - **Returns**:
      - recognizedtext (str): Extracted text from the image.
 ```python
