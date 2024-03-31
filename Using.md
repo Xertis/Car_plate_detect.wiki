@@ -1,20 +1,20 @@
 ### CarPlate Class
 
 #### Initialization
-- modelpath (str)**: Path to the YOLO model.
+- modelpath (str): Path to the YOLO model.
 - **tesseractpath (str): Path to Tesseract executable.
 - tesseractwhitelist (str): Whitelist for Tesseract OCR characters.
 
 #### Methods
 
-1. readtext(image: Union[str, Image.Image]) -> str**
+1. readtext(image: Union[str, Image.Image]) -> str
    - This method reads text from an image using Tesseract OCR.
    - **Parameters**:
      - image (Union[str, Image.Image]): Input image file path or Pillow image object.
    - **Returns**:
      - recognizedtext (str): Extracted text from the image.
 
-2. CarPlatedetect(path: str) -> Image.Image**
+2. CarPlatedetect(path: str) -> Image.Image
    - This method detects and extracts a car plate from an image using YOLO model.
    - **Parameters**:
      - path (str): Path to the input image.
