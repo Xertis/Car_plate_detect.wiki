@@ -24,7 +24,7 @@ text = cp.read_text(image) -> str
    - **Parameters**:
      - path (str): Path to the input image.
    - **Returns**:
-     - croppedimage (Image.Image): Cropped image of the detected car plate.
+     - cropped_image (Image.Image): Cropped image of the detected car plate.
      - False: If no car plate is detected in the image.
 ```python
 image = cp.CarPlate_detect(r"D:\example.jpg") -> Pillow.Image
